@@ -1,6 +1,6 @@
-# flutter_application_1
+# Glow Care
 
-A GlowCare skincare store built with Flutter.
+Skincare app project built with Flutter.
 
 Features:
 - Search skincare products
